@@ -1,0 +1,7 @@
+balanced_dataset/
+faces512_search_api/
+faces512_wikimedia/
+models/
+search_api/images/
+wikimedia_extraction/images/
+# *.csv

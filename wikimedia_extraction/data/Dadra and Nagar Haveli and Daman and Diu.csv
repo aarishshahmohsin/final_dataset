@@ -1,0 +1,4 @@
+association,person,image,birthDate,personLabel,associationLabel,Gender
+http://www.wikidata.org/entity/Q631849,http://www.wikidata.org/entity/Q15486572,http://commons.wikimedia.org/wiki/Special:FilePath/Narayan%20Hemchandra%20%28cropped%29.jpg,1855-01-01T00:00:00Z,Narayan Hemchandra,Diu,male
+http://www.wikidata.org/entity/Q463252,http://www.wikidata.org/entity/Q2729971,http://commons.wikimedia.org/wiki/Special:FilePath/Ardeshar%20Khabardar.jpg,1881-11-06T00:00:00Z,Ardeshar Khabardar,Daman,male
+http://www.wikidata.org/entity/Q463252,http://www.wikidata.org/entity/Q23883763,http://commons.wikimedia.org/wiki/Special:FilePath/Shirley%20Setia%20snapped%20at%20Miss%20Diva%202020%20Mumbai%20Preliminary%20Event.jpg,1995-07-02T00:00:00Z,Shirley Setia,Daman,female
